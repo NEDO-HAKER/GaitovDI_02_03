@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/navigation"
+    app:startDestination="@id/log_in">
+
+    <fragment
+        android:id="@+id/log_in"
+        android:name="com.example.gaitovdi_02_03.Log_in"
+        android:label="login">
+        <action
+            android:id="@+id/action_login_to_form"
+            app:destination="@id/main_screen"
+            app:popUpTo="@id/log_in"
+            app:popUpToInclusive="true"/>
+    </fragment>
+
+    <fragment
+        android:id="@+id/main_screen"
+        android:name="com.example.gaitovdi_02_03.Main_screen"
+        android:label="mainscreen">
+        <action
+            android:id="@+id/action_form_to_list"
+            app:destination="@id/rez_screen" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/rez_screen"
+        android:name="com.example.gaitovdi_02_03.Rez_screen"
+        android:label="rezscreen">
+
+<!--        <action-->
+<!--            android:id="@+id/action_list_to_form"-->
+<!--            app:destination="@id/rez_screen"-->
+<!--            app:popUpTo="@id/rez_screen"-->
+<!--            app:popUpToInclusive="true" />-->
+
+        <action
+            android:id="@+id/action_list_to_login"
+            app:destination="@id/log_in"
+            app:popUpTo="@id/navigation"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+</navigation>
